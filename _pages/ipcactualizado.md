@@ -5,19 +5,21 @@ header:
   image: /assets/images/newheader-gitipcl.jpg
 ---
 
-## RESULTADOS OCTUBRE 2026
+## RESULTADOS NOVIEMBRE 2026
 
-El nivel general del Índice de Precios al Consumidor Actualizado (IPCA) aumentó un 2.4 por ciento en octubre, luego de haber aumentado un 2.0 por ciento en septiembre impulsado por el aumento de precios de las divisiones de Vivienda, agua, electricidad, gas y otros combustibles y Alimentos y bebidas no alcohólicas, que explicaron alrededor del 30.0 y 18.0 por ciento de la inflación respectivamente (Cuadros 1 y 2). En comparación, la tasa de inflación mensual oficial publicada por el INDEC fue de 2.2 por ciento (Figura 1).
+El nivel general del Índice de Precios al Consumidor Actualizado (IPCA) aumentó un 1.8 por ciento en noviembre, luego de haber aumentado un 2.4 por ciento en octubre impulsado por el aumento de precios de las divisiones de Vivienda, agua, electricidad, gas y otros combustibles y Recreación y cultura, que explicaron alrededor del 33.8 y 13.3 por ciento de la inflación respectivamente (Cuadros 1 y 2). En comparación, la tasa de inflación mensual oficial publicada por el INDEC fue de 1.5 por ciento (Figura 1).
 
-Durante los últimos 12 meses, la inflación interanual fue de 34.3 por ciento, comparado con el valor de 33.1 por ciento en los datos oficiales (Cuadro 1). 
+Durante los últimos 12 meses, la inflación interanual fue de 33.4 por ciento, comparado con el valor de 31.9 por ciento en los datos oficiales (Cuadro 1). 
 
 
 ***Para leer el informe completo, haga click [aquí](https://mrozada.github.io/inflacionlatente/).***
 
-![Series de tiempo IPC-Actualizado e IPC-INDEC](/assets/images/TimeSeriesTasaMensualIPCA1026.png)
+![Series de tiempo IPC-Actualizado e IPC-INDEC](/assets/images/TimeSeriesTasaMensualIPCA1126.png)
 
 
 ***Links a informes en PDF***
+
+[Noviembre 2026](https://github.com/mrozada/mrozada.github.io/blob/master/assets/pdf/inflacion_actualizada_noviembre2026.pdf)
 
 [Octubre 2026](https://github.com/mrozada/mrozada.github.io/blob/master/assets/pdf/inflacion_actualizada_octubre2026.pdf)
 
