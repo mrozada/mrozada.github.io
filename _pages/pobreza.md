@@ -5,6 +5,15 @@ header:
   image: /assets/images/header-git4.jpg
 ---
 
+## ¿QUÉ POBREZA MIDE EL OBSERVATORIO DE LA UCA?
+
+Cada vez que el Observatorio de la Deuda Social Argentina (ODSA-UCA) publica una pobreza muy por encima de la oficial, la explicación es la misma. Su director, Agustín Salvia, sostiene que la Encuesta de la Deuda Social Argentina (EDSA) capta con más intensidad los cordones del conurbano y otras periferias urbanas. El informe de diciembre del ODSA lo dice explícitamente: la EDSA “representa mejor a los conurbanos de las grandes ciudades”. El ejemplo que da es el Gran Buenos Aires, donde dice incluir 30 partidos contra los 24 de la Encuesta Permanente de Hogares (EPH) del INDEC, y el argumento abarca también a las otras grandes áreas metropolitanas.
+
+El argumento se puede poner a prueba. El ODSA publicó los microdatos de la EDSA de 2017 a 2024, y el INDEC los de la EPH y los resultados del Censo 2022 por partido.
+
+***Para leer la nota completa haga click [aqui](/assets/pdf/nota_edsa_conurbano.pdf).***
+
+
 ## NUEVA MEDICION DE LA INDIGENCIA Y LA POBREZA BASADA EN LA ENGHo 2017-18
 
 ***Resultados del segundo trimestre de 2026***
