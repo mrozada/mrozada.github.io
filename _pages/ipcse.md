@@ -5,11 +5,11 @@ header:
   image: /assets/images/header-git4.jpg
 ---
 
-## RESULTADOS OCTUBRE 2026
+## RESULTADOS NOVIEMBRE 2026
 
-**El Índice de Precios al Consumidor nacional sin estacionalidad (IPCse) aumentó un 2.1 por ciento en Octubre, luego de haber aumentado un 1.8 por ciento en Septiembre.**
+**El Índice de Precios al Consumidor nacional sin estacionalidad (IPCse) aumentó un 1.5 por ciento en Noviembre, luego de haber aumentado un 2.1 por ciento en Octubre.**
 
-En Octubre los factores estacionales contribuyeron a que la medición oficial de la inflación fuera 0.1 puntos porcentuales mayor que sin estacionalidad, 2.2 por ciento versus 2.1 por ciento. Esta diferencia de 0.1 puntos porcentuales en la inflación oficial de Octubre se explica fundamentalmente por el comportamiento de la división Prendas de vestir y calzado donde los factores estacionales hicieron que la medición oficial fuera 1.3 puntos porcentuales más alta (Figura 2 del informe). Durante los últimos 12 meses, el índice aumentó un 33.1 por ciento antes del ajuste estacional (datos oficiales de INDEC). <br>
+En Noviembre los factores estacionales prácticamente no modificaron la medición oficial de la inflación: con y sin estacionalidad, el nivel general aumentó 1.5 por ciento. Por divisiones, los factores estacionales hicieron que la medición oficial fuera más alta en Salud (0.6 puntos porcentuales) y Bienes y servicios varios (0.6), y más baja en Educación (0.7) (Figura 2 del informe). Durante los últimos 12 meses, el índice aumentó un 31.9 por ciento antes del ajuste estacional (datos oficiales de INDEC). <br>
 
 
 ***Para leer el informe completo, haga click [aquí](https://mrozada.github.io/IPCse/).***
@@ -21,6 +21,8 @@ En Octubre los factores estacionales contribuyeron a que la medición oficial de
 
 
 ***Links a informes en PDF***
+
+[Noviembre 2026](https://github.com/mrozada/mrozada.github.io/blob/master/assets/pdf/IPCse%20-%202026-11%20-%20INDICE%20DE%20PRECIOS%20AL%20CONSUMIDOR%20SIN%20ESTACIONALIDAD.pdf)
 
 [Octubre 2026](https://github.com/mrozada/mrozada.github.io/blob/master/assets/pdf/IPCse%20-%202026-10%20-%20INDICE%20DE%20PRECIOS%20AL%20CONSUMIDOR%20SIN%20ESTACIONALIDAD.pdf)
 
